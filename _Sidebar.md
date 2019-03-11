@@ -1,6 +1,6 @@
 # Bio Objects
-## Basics
-## Annotations
+### Basics
+### Annotations
 ## Setters and Getters
 ## Composition
 ## Inheritance
