@@ -1,7 +1,7 @@
 # Bio Objects
-### Basics
-### Annotations
-## Setters and Getters
+Basics
+Annotations
+Setters and Getters
 ## Composition
 ## Inheritance
 ## Serialization and Deserialization
