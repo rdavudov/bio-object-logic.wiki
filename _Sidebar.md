@@ -27,3 +27,5 @@
 ## Bio Time
 - getTime()
 - getDiff()
+## FAQ
+## License
