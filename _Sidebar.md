@@ -4,7 +4,7 @@
 - [Setters and Getters](Setters-and-Getters)
 - [Composition](Composition)
 - [Dictionary](Bio-Dictionary)
-- Inheritance
+- [Inheritance](Inheritance)
 - Serialization and Deserialization
 - Compression
 - Encryption
