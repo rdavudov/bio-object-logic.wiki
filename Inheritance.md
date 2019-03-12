@@ -5,7 +5,7 @@ Bio Object can be inherited to add new tags. But ```@BioObj``` must exist in sub
 public class Car extends BioObject {
 	@BioTag(type="String", isInheritable=false)
 	public static final String PRODUCER = "producer" ;
-	@BioTag(type="Engine", expression="engine")
+	@BioTag(type="Engine")
 	public static final String ENGINE = "engine" ;
 	@BioTag(type="Integer", initial="2007")
 	public static final String YEAR_OF_PRODUCTION = "year_of_production" ;
@@ -30,7 +30,7 @@ Currently bio dictionary will contain two different Bio Objects ```Car``` and ``
 	<obj type="Car" name="car" code="28201" version="0" class="com.linkedlogics.bio.test.car.Car">
 		<tag name="key_password" code="838" type="String" is-xml-exportable="false"/>
 		<tag name="year_of_production" code="1031" type="Integer" initial="2007"/>
-		<tag name="engine" code="8335" type="Engine" expression="engine"/>
+		<tag name="engine" code="8335" type="Engine"/>
 		<tag name="producer" code="10263" type="String"/>
 		<tag name="mileage" code="24437" type="Long" is-encodable="false"/>
 		<tag name="is_new_car" code="32389" type="Boolean" expression="year_of_production > 2016"/>
@@ -38,7 +38,7 @@ Currently bio dictionary will contain two different Bio Objects ```Car``` and ``
 	<obj type="SportCar" name="sport_car" code="31721" version="0" class="com.linkedlogics.bio.test.car.SportCar">
 		<tag name="key_password" code="838" type="String" is-xml-exportable="false"/>
 		<tag name="year_of_production" code="1031" type="Integer" initial="2007"/>
-		<tag name="engine" code="8335" type="Engine" expression="engine"/>
+		<tag name="engine" code="8335" type="Engine"/>
 		<tag name="max_speed" code="11847" type="Integer"/>
 		<tag name="mileage" code="24437" type="Long" is-encodable="false"/>
 		<tag name="is_new_car" code="32389" type="Boolean" expression="year_of_production > 2016"/>
@@ -55,7 +55,7 @@ package com.linkedlogics.bio.test.car;
 public class Car extends BioObject {
 	@BioTag(type="String", isInheritable=false)
 	public static final String PRODUCER = "producer" ;
-	@BioTag(type="Engine", expression="engine")
+	@BioTag(type="Engine")
 	public static final String ENGINE = "engine" ;
 	@BioTag(type="Integer", initial="2007")
 	public static final String YEAR_OF_PRODUCTION = "year_of_production" ;
@@ -84,7 +84,7 @@ Here ```com.linkedlogics.bio.test.car.ext.Car``` is more recent and contains inh
 	<obj type="Car" name="car" code="28201" version="0" class="com.linkedlogics.bio.test.car.ext.Car">
 		<tag name="key_password" code="838" type="String" is-xml-exportable="false"/>
 		<tag name="year_of_production" code="1031" type="Integer" initial="2007"/>
-		<tag name="engine" code="8335" type="Engine" expression="engine"/>
+		<tag name="engine" code="8335" type="Engine"/>
 		<tag name="max_speed" code="11847" type="Integer"/>
 		<tag name="mileage" code="24437" type="Long" is-encodable="false"/>
 		<tag name="is_new_car" code="32389" type="Boolean" expression="year_of_production > 2016"/>
@@ -92,7 +92,7 @@ Here ```com.linkedlogics.bio.test.car.ext.Car``` is more recent and contains inh
 	<obj type="SportCar" name="sport_car" code="31721" version="0" class="com.linkedlogics.bio.test.car.SportCar">
 		<tag name="key_password" code="838" type="String" is-xml-exportable="false"/>
 		<tag name="year_of_production" code="1031" type="Integer" initial="2007"/>
-		<tag name="engine" code="8335" type="Engine" expression="engine"/>
+		<tag name="engine" code="8335" type="Engine"/>
 		<tag name="max_speed" code="11847" type="Integer"/>
 		<tag name="mileage" code="24437" type="Long" is-encodable="false"/>
 		<tag name="is_new_car" code="32389" type="Boolean" expression="year_of_production > 2016"/>
