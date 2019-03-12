@@ -19,7 +19,7 @@ public class Car extends BioObject {
 Here ```Engine``` is a type of different Bio Object as below.
 ```java
 @BioObj(code=2, name="engine", type="Engine")
-public class BioEngine extends BioObject  {
+public class Engine extends BioObject  {
 	@BioTag(type="Integer", initial="3200")
 	public static final String CAPACITY = "capacity" ;
 	@BioTag(type="Integer", initial="250")
