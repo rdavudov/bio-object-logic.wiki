@@ -28,19 +28,19 @@ byte[] encoded = parser.encode(c, true) ;
 ```
 First boolean is flag indicates **isCompressed**.
 
-## Encryption
-You can specify [encrypter](Bio-Dictionary#setencrypterinitializer) for encryption and set encryption flag during encoding as follows:
-```java
-byte[] encoded = parser.encode(c, true, true) ;
-```
-Second boolean is flag indicates **isEncrypted**.
-
 ## Lossless
 There can be a case where we have lots of additional tags (undefined) but still want to encode them. In this case ```BioObjectBinarParser``` supports **lossless** encoding. Which actually exports Bio Object to XML and serializes XML to bytes with a custom flag. While decoding, parser knows that these bytes are output of XML and reverse same operation and you get exactly same Bio Object as before.
 ```java
-byte[] encoded = parser.encode(c, false, false, true) ;
+byte[] encoded = parser.encode(c, false, true) ;
 ```
-Third boolean is flag indicates **isLossless**.
+Second boolean is flag indicates **isLossless**.
+
+## Encryption
+You can specify [encrypter](Bio-Dictionary#setencrypterinitializer) for encryption and set encryption flag during encoding as follows:
+```java
+byte[] encoded = parser.encode(c, true, false, true) ;
+```
+Third boolean is flag indicates **isEncrypted**.
 
 ## Arrays and Lists
 You can also encode Bio Object arrays or lists. Nothing changes from coding side.
