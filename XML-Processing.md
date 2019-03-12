@@ -29,7 +29,7 @@ public class Engine extends BioObject  {
 	public static final String ENGINE_TYPE = "engine_type" ;
 }
 ```
-**Note that** key_password tag is ```isExportable=false``` which means we will find it inside XML or JSON.
+**Note that** **key_password** tag is ```isExportable=false``` which means we will not find it inside XML or JSON.
 ```java
 Engine e = new Engine() ;
 e.set()
@@ -57,7 +57,7 @@ It will generate following XML:
     <year-of-production type="Integer">2007</year-of-production>
 </car>
 ```
-**Note that** undefined_tag is also exported.
+**Note that** **undefined_tag** is also exported but we can't find **key_password**.
 
 ## XML Parsing/Mapping
 Same generated XML can be parsed to same Bio Object and its inner instances. You need to use ```BioObjectXmlParser``` class for this purpose. 
