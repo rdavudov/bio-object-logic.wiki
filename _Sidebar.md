@@ -3,6 +3,7 @@
 - Annotations
 - [Setters and Getters](Setters-and-Getters)
 - Composition
+- Dictionary
 - Inheritance
 - Serialization and Deserialization
 - Compression
