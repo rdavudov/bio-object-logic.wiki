@@ -32,7 +32,7 @@ public class Engine extends BioObject  {
 **Note that** **key_password** tag is ```isExportable=false``` which means we will not find it inside XML or JSON.
 ```java
 Engine e = new Engine() ;
-e.set()
+e.set(Engine.CAPACITY, 4000);
 Car c = new Car() ;
 c.set(Car.ENGINE, e) ;
 c.set(Car.PRODUCER, "Toyota") ;
@@ -46,7 +46,7 @@ It will generate following XML:
 <?xml version="1.0" encoding="UTF-8"?>
 <car type="Car" code="28201">
     <engine type="Engine" code="20998">
-        <capacity type="Integer">3200</capacity>
+        <capacity type="Integer">4000</capacity>
         <engine-type type="EngineType">vee</engine-type>
         <horse-power type="Integer">250</horse-power>
         <number-of-cylinders type="Integer">6</number-of-cylinders>
