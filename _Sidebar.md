@@ -5,7 +5,7 @@
 - [Composition](Composition)
 - [Dictionary](Bio-Dictionary)
 - [Inheritance](Inheritance)
-- Serialization and Deserialization
+- [Serialization](Serialization)
 - Compression
 - Encryption
 - XML Processing
