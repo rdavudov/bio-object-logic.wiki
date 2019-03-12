@@ -1,5 +1,5 @@
-## [Bio Objects](#Bio-Objects-Basics)
-- [Basics](#Bio-Objects-Basics)
+## [Bio Objects](Bio-Objects-Basics)
+- [Basics](Bio-Objects-Basics)
 - Annotations
 - Setters and Getters
 - Composition
