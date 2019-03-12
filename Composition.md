@@ -28,7 +28,13 @@ public class Engine extends BioObject  {
 	public static final String NUMBER_OF_CYLINDERS = "number_of_cylinders" ;
 }
 ```
-Here if we have changed ```type="Engine"``` to ```type="CarEngine"``` then we would also modify tag definition in car and set correct type. But practically it is more than fine to leave ```type()``` untouched and use class names as types.
+Here if we have changed ```type="Engine"``` to ```type="CarEngine"``` then we would also modify tag definition in ```Car``` and set correct type. But practically it is more than fine to leave ```type()``` untouched and use class names as types.
+```java
+@BioObj(code=1, name="car", type="Car")
+public class Car extends BioObject {
+	@BioTag(type="CarEngine")
+	public static final String ENGINE = "engine" ;
+}
 
 Also a Bio Object can have an array of Bio Objects as following:
 ```java
