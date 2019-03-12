@@ -98,6 +98,75 @@ public class MySuperTags {
 	public static final String PROCESSED_TIME = "_processed_time" ;
 }
 ```
+## @BioRemoteObj and @BioRemoteTag
+Let's assume we have a compiled and packaged Car class which extends Bio Object. And in our current project we need to add more tags to Car. There are two ways of doing it.
+- by extending Car using [Inheritance](Inheritance)
+- by adding remote tags
+
+Here we will show how to use ```@BioRemoteTag``` to achieve above. Inheritance example will be discussed later. 
+```java
+@BioRemoteObj
+public class NewCar {
+	@BioRemoteTag(obj="Car", type="String")
+	public static final String MULTI_MEDIA_SYSTEM = "multi_media_system" ;
+
+	@BioRemoteTag(obj="Car", type="Integer", initial="6")
+	public static final String SPEAKERS = "speakers" ;
+}
+```
+Here we annotate that NewCar class will modify dictionary. Be careful we are not extending Car here we just add new tag definition to dictionary. In order to indicate which Bio Object is on targed we need to speficy ```obj``` property in ```@BioRemoteTag``` annotation. Here we must provide ```type()``` of Bio Object.
+
+Remote tags can be applied to multiple Bio Objects as following:
+```java
+@BioRemoteObj
+public class NewCar {
+	@BioRemoteTag(obj="Car", code=100, type="String")
+	@BioRemoteTag(obj="Truck", code=100, type="String")
+	@BioRemoteTag(obj="Ship", code=100, type="String")
+	public static final String MULTI_MEDIA_SYSTEM = "multi_media_system" ;
+
+	@BioRemoteTag(obj="Car", code=101, type="Integer", initial="6")
+	@BioRemoteTag(obj="Truck", code=201, type="String")
+	public static final String SPEAKERS = "speakers" ;
+}
+```
+Here multiple Bio Object definitions are impacted each will receive a tag definition. Other tag properties are also available for Remote and Super tags.
+
+## @BioProfile
+When Bio Objects are used extensively through out the projects sometimes unnecessary objects are added to the dictionary because they are inside JAR files with necessary annotations. But in some cases not all these Bio Objects are needed to be added to dictionary. Developers can use ```@BioProfile``` annotations to mark Bio Objects for each project. Bio Object having custom profiles will be checked and added to dictionary only if bio profile exist in configuration.
+```java
+@BioObj
+public class Car extends BioObject {
+...
+}
+
+@BioObj
+@BioProfile(profile="marine")
+public class Ship extends BioObject {
+...
+}
+
+@BioObj
+public class Truck extends BioObject {
+...
+}
+```
+By default ```Car``` and ```Truck``` will be added to the dictionary but ```Ship``` will checked against profiles. If not profile is set then ```Ship``` will be loaded to the dictionary.
+
+In order to set profiles we need to modify BioDictionaryBuilder instance as following:
+```java
+new BioDictionaryBuilder().addProfile("marine").addProfile("air").build();
+```
+Now all Bio Objects having profiles equal to "marine" or "air" will also be added to the dictionary. By the way a Bio Object can have more than one profile.
+```java
+@BioObj
+@BioProfile(profile="marine")
+@BioProfile(profile="air")
+public class Plane extends BioObject {
+...
+}
+```
+
 
 ## <a name="bio_types"></a>Bio Types
 - ```Byte```
