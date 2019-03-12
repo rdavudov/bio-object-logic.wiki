@@ -46,3 +46,5 @@ Currently bio dictionary will contain two different Bio Objects ```Car``` and ``
 </dictionary>
 ```
 **Note that** ```SportCar``` doesn't contain **producer** because it is ```isInheritable=false``` but contains additional **max_speed**.
+
+If subclass also 
