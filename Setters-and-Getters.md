@@ -43,3 +43,16 @@ public class Vehicle extends BioObject {
   }
 }
 ```
+## Removals
+There are also several methods for removing tags from Bio Object. 
+```java
+v.remove(Vehicle.PRODUCER) ;
+v.remove(Vehicle.YEAR_OF_PRODUCTION) ;
+v.remove("undefined tag", "Hello world") ;
+```
+Or to remove all tags you can call ```clear()``` or ```empty()```
+```java
+v.clear() ;
+v.empty().set(Vehicle.PRODUCER, "Ford") ;
+```
+The only difference is ```empty()``` returns Bio Object instance.
