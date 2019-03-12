@@ -35,7 +35,7 @@ public class Car extends BioObject {
 	@BioTag(type="CarEngine")
 	public static final String ENGINE = "engine" ;
 }
-
+```
 Also a Bio Object can have an array of Bio Objects as following:
 ```java
 @BioObj
@@ -44,6 +44,6 @@ public class Plane extends BioObject {
 	public static final String YEAR_OF_PRODUCTION = "year_of_production" ;
 
 	@BioTag(type="Engine", isArray=true)
-	public static final String ENGINE = "engine" ;
+	public static final String ENGINES = "engines" ;
 }
 ```
