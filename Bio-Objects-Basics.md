@@ -36,12 +36,12 @@ First of all we need to create dictionary which is done by following code. Bio D
  ```java
  Car c = BioDictionary.getDictionary().getFactory().newBioObject(Car.class) ;
  ```
-Difference is in that second method will use latest concrete class in the classpath which extends Vehicle and adds some more tags. If you use first method you will get an instance of exact ```Vehicle``` class. 
+Difference is in that second method will use latest concrete class in the classpath which extends Car and adds some more tags. If you use first method you will get an instance of exact ```Car``` class. 
 
 You can also provide initial values as Bio Object to factory method where new Bio Object will contain all those initial values as following:
  ```java
 BioObject initials = new BioObject() ;
 initials.set("producer", "Toyota") ;
 
-Car vc = BioDictionary.getDictionary().getFactory().newBioObject(Car.class, initials) ;
+Car c = BioDictionary.getDictionary().getFactory().newBioObject(Car.class, initials) ;
  ```
