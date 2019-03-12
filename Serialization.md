@@ -11,7 +11,7 @@ byte[] encoded = parser.encode(c) ;
 ```
 Bio Object only serializes tags and values. No other class information is not serialized. We rely on dictionary definition on the other side which will decode same bytes. 
 ```java
-Car c2 = parser.decode(encoded) ;
+Car c2 = (Car) parser.decode(encoded) ;
 ```
 **Note that** only tags having definition will be encoded. Therefore, **"undefined tag"** will be lost during these steps.
 
@@ -48,13 +48,13 @@ You can also encode Bio Object arrays or lists. Nothing changes from coding side
 Car[] cArray = new Car[3] ;
 for (int i=0; i < cArray.length; i++) {
 	cArray[i] = new Car() ;
-	c.set(Car.PRODUCER, "Toyota") ;
-	c.set(Car.YEAR_OF_PRODUCTION, 2010 + i) ;
+	cArray[i].set(Car.PRODUCER, "Toyota") ;
+	cArray[i].set(Car.YEAR_OF_PRODUCTION, 2010 + i) ;
 }
 
 BioObjectBinaryParser parser = new BioObjectBinaryParser() ;
 byte[] encoded = parser.encode(cArray) ;
 ```
 ```java
-Car[] cArray2 = parser.decode(encoded) ;
+Car[] cArray2 = (Car[]) parser.decode(encoded) ;
 ```
