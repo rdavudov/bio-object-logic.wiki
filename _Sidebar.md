@@ -2,7 +2,7 @@
 - [Basics](Bio-Objects-Basics)
 - [Annotations](Bio-Objects-Annotations)
 - [Setters and Getters](Setters-and-Getters)
-- Composition
+- [Composition](Composition)
 - Dictionary
 - Inheritance
 - Serialization and Deserialization
