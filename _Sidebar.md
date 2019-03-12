@@ -1,6 +1,6 @@
 ## [Bio Objects](Bio-Objects)
 - [Basics](Bio-Objects-Basics)
-- Annotations
+- [Annotations](Bio-Objects-Annotations)
 - [Setters and Getters](Setters-and-Getters)
 - Composition
 - Dictionary
