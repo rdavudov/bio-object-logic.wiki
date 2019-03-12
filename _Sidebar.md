@@ -3,7 +3,7 @@
 - [Annotations](Bio-Objects-Annotations)
 - [Setters and Getters](Setters-and-Getters)
 - [Composition](Composition)
-- Dictionary
+- [Dictionary](Bio-Dictionary)
 - Inheritance
 - Serialization and Deserialization
 - Compression
