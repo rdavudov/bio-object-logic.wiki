@@ -42,7 +42,8 @@ You can also provide initial values as Bio Object to factory method where new Bi
  ```java
 BioObject initials = new BioObject() ;
 initials.set("producer", "Toyota") ;
- Vehicle v = BioDictionary.getDictionary().getFactory().newBioObject(Vehicle.class, initials) ;
+
+Vehicle v = BioDictionary.getDictionary().getFactory().newBioObject(Vehicle.class, initials) ;
  ```
 
 ## Setters and Getters
