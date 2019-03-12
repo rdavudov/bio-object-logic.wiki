@@ -99,3 +99,11 @@ Here ```com.linkedlogics.bio.test.car.ext.Car``` is more recent and contains inh
 	</obj>
 </dictionary>
 ```
+And if factory methods will be used to create Bio Objects you will get instance of newer class.
+```java
+Car c = BioDictionary.getDictionary().getFactory().newBioObject(Car.class) ;
+System.out.println(c.getClass()) ;
+```
+```
+class com.linkedlogics.bio.test.car.ext.Car
+```
