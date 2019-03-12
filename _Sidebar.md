@@ -6,8 +6,6 @@
 - [Dictionary](Bio-Dictionary)
 - [Inheritance](Inheritance)
 - [Serialization](Serialization)
-- Compression
-- Encryption
 - XML Processing
 - Dynamic and Conditional
 - JSON Processing
