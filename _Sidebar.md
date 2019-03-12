@@ -1,5 +1,5 @@
-## Bio Objects
-- Basics
+## [Bio Objects](#https://github.com/rdavudov/bio-object-logic/wiki/Bio-Objects-Basics)
+- [Basics](#https://github.com/rdavudov/bio-object-logic/wiki/Bio-Objects-Basics)
 - Annotations
 - Setters and Getters
 - Composition
