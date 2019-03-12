@@ -29,6 +29,7 @@ public class Engine extends BioObject  {
 	public static final String ENGINE_TYPE = "engine_type" ;
 }
 ```
+**Note that** key_password tag is ```isExportable=false``` which means we will find it inside XML or JSON.
 ```java
 Engine e = new Engine() ;
 e.set()
@@ -36,3 +37,35 @@ Car c = new Car() ;
 c.set(Car.ENGINE, e) ;
 c.set(Car.PRODUCER, "Toyota") ;
 c.set(Car.KEY_PASSWORD, "12345") ;
+c.set("undefined tag", "Hello World") ;
+
+System.out.println(c.toXml()) ;
+```
+It will generate following XML:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<car type="Car" code="28201">
+    <engine type="Engine" code="20998">
+        <capacity type="Integer">3200</capacity>
+        <engine-type type="EngineType">vee</engine-type>
+        <horse-power type="Integer">250</horse-power>
+        <number-of-cylinders type="Integer">6</number-of-cylinders>
+    </engine>
+    <is-new-car type="Boolean">false</is-new-car>
+    <producer type="String">Toyota</producer>
+    <undefined-tag type="String">Hello World</undefined-tag>
+    <year-of-production type="Integer">2007</year-of-production>
+</car>
+```
+**Note that** undefined_tag is also exported.
+
+## XML Parsing/Mapping
+Same generated XML can be parsed to same Bio Object and its inner instances. You need to use ```BioObjectXmlParser``` class for this purpose. 
+```java
+BioObjectXmlParser parser = new BioObjectXmlParser() ;
+Car c = (Car) parser.parse(new FileInputStream("car.xml")) ;
+```
+Another way of parsing from XML is to use a static method ```fromXml(String xml)``` inside ```BioObject``` class. For example:
+```java
+Car c = (Car) BioObject.fromXml(xml) ;
+```
