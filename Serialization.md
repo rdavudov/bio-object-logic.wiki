@@ -14,6 +14,7 @@ Bio Object only serializes tags and values. No other class information is not se
 Car c2 = (Car) parser.decode(encoded) ;
 ```
 **Note that** only tags having definition will be encoded. Therefore, **"undefined tag"** will be lost during these steps.
+
 **Note that** tags having ```isEncodable=false``` property are also will not be encoded.
 
 Here is full implementation of ```encode()```
