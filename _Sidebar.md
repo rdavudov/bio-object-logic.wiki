@@ -1,4 +1,4 @@
-## [Bio Objects](Bio-Objects)
+## [Bio Objects](Home)
 - [Basics](Bio-Objects-Basics)
 - [Annotations](Bio-Objects-Annotations)
 - [Setters and Getters](Setters-and-Getters)
