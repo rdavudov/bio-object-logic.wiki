@@ -55,4 +55,4 @@ Or to remove all tags you can call ```clear()``` or ```empty()```
 v.clear() ;
 v.empty().set(Vehicle.PRODUCER, "Ford") ;
 ```
-The only difference is ```empty()``` returns Bio Object instance.
+The only difference is ```empty()``` returns current Bio Object instance or this.
