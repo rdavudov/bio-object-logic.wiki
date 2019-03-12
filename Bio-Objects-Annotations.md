@@ -14,6 +14,13 @@ Also it contains several optional properties.
 - ```dictionary()``` is used to define dictionary id. Bio Objects can have multiple dictionaries with their own objects. **code** must be unique within one dictionary. But if more projects are using Bio Objects it will be hard to maintain uniqueness of these codes. By having separate dictionary this problem can be managed.
 - ```isLarge()``` by default all arrays/lists/objects lengths are encoded as **short** which may create problem when you try to serialize an byte array with length more than Short.MAX_VALUE (32767). Once this property is set all lengths are encoded as **int** which solves this problem but increases encoded bytes.
 
+```java
+@BioObj(code=1, dictionary=1, name="car", type="Car", isLarge=true)
+public class Car extends BioObject { 
+...
+}
+```
+
 ## @BioTag
 Tags are fields inside Bio Objects which are serialized or parsed from XML or JSON. Using this annotation we define all necessary information to perform these operations.
 - ```code()``` codes are auto-generated if not provided. **code** is used in serialization to indicate which tag's data is serialized.
