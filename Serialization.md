@@ -41,3 +41,20 @@ There can be a case where we have lots of additional tags (undefined) but still 
 byte[] encoded = parser.encode(c, false, false, true) ;
 ```
 Third boolean is flag indicates **isLossless**.
+
+## Arrays and Lists
+You can also encode Bio Object arrays or lists. Nothing changes from coding side.
+```java
+Car[] cArray = new Car[3] ;
+for (int i=0; i < cArray.length; i++) {
+	cArray[i] = new Car() ;
+	c.set(Car.PRODUCER, "Toyota") ;
+	c.set(Car.YEAR_OF_PRODUCTION, 2010 + i) ;
+}
+
+BioObjectBinaryParser parser = new BioObjectBinaryParser() ;
+byte[] encoded = parser.encode(cArray) ;
+```
+```java
+Car[] cArray2 = parser.decode(encoded) ;
+```
