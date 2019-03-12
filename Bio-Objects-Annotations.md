@@ -24,7 +24,7 @@ public class Car extends BioObject {
 ## @BioTag
 Tags are fields inside Bio Objects which are serialized or parsed from XML or JSON. Using this annotation we define all necessary information to perform these operations.
 - ```code()``` codes are auto-generated if not provided. **code** is used in serialization to indicate which tag's data is serialized.
-- ```type()``` indicates types can be used in Bio Objects. This information is used in lots of places such as seriazliation, XML parsing, JSON parsing, formatting etc. Here are supported [types](#bio_types).
+- ```type()``` indicates types can be used in Bio Objects. This information is used in lots of places such as seriazliation, XML parsing, JSON parsing, formatting etc. Here are supported [types](Bio-Objects-Annotations#bio-types).
 - ```isArray()``` indicates this field contains array of ```type()```.
 - ```isList()``` indicates this field contains list of ```type()```.
 - ```isEncodable()``` by default all tags are encodable or serializable. If want a tag not to be serialized then this property must be ```false```.
