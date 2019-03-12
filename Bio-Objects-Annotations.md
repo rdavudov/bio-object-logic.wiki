@@ -167,6 +167,8 @@ public class Plane extends BioObject {
 }
 ```
 
+## Bio Tag Compatibility
+This section is not ready yet. Here it will be discussed how to handle different versions of same Bio Object where existing tag definitions are changed such as Integer became Double or String[] became Integer[] etc.
 
 ## <a name="bio_types"></a>Bio Types
 - ```Byte```
