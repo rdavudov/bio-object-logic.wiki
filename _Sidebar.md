@@ -21,7 +21,7 @@
 - [Basics](Bio-Expression-Basics)
 - [Operations](Bio-Expression-Operations)
 - [Arrays Operations](Bio-Expression-Array-Operations)
-- [Formatted](Bio-Expression-Formatted)
+- [String Interpolation](Bio-Expression-String-Interpolation)
 - Custom Functions
 ## Bio Time
 - getTime()
