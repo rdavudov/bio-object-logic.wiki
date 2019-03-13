@@ -22,7 +22,7 @@
 - [Operations](Bio-Expression-Operations)
 - [Arrays Operations](Bio-Expression-Array-Operations)
 - [String Interpolation](Bio-Expression-String-Interpolation)
-- Custom Functions
+- [Functions](Bio-Expression-Functions)
 ## Bio Time
 - getTime()
 - getDiff()
