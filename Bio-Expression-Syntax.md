@@ -21,6 +21,12 @@ For arithmetic operations you can use standard symbols. As in following examples
 
 ```2 ^ 32 - 2 ^ 30```
 
+**Note that** **\*** and **+** can also be used by strings. As in following examples:
+
+```(car.name + " ") * 5```
+
+```"Mr." + driver.name + " " + driver.lastname```
+
 ## Between Operator (x < y < z)
 You can also use between syntax for checking in range. As in following example:
 
