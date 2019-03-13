@@ -1,12 +1,14 @@
 ## Syntax
 This section describes syntax of Bio Expressions. 
 
-## Logical Operators (and or < > <= >=)
+## Logical Operators (and or < > <= >= = !=)
 For logical operations you can use **and** or **or** tokens. As in following examples:
 
 ```car.year_of_production > 2015 or car.fuel_efficiency < 12.4```
 
 ```car.is_sport_car and (car.producer = "BMW" or car.max_speed >= 200)```
+
+```car.engine.engine_type != "vee" or car.producer = "BMW"```
 
 ## Arithmetic Operators (+ - * / % ^)
 For arithmetic operations you can use standard symbols. As in following examples:
@@ -23,3 +25,10 @@ For arithmetic operations you can use standard symbols. As in following examples
 You can also use between syntax for checking in range. As in following example:
 
 ```4 < car.engine.cylinders <= 6 and car.fuel_efficiency < 15.4```
+
+## Negation Operator (!)
+You can negate boolean results by ```!``` symbol. As in following example:
+
+```!(car.is_sport_car or car.max_speed > 200)```
+
+```!car.is_sport_car```
