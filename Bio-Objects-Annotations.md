@@ -33,8 +33,8 @@ Tags are fields inside Bio Objects which are serialized or parsed from XML or JS
 - ```isInheritable()``` by default is true and indicates that this tag can be accessed and [inherited](Inheritance) in sub classes.
 - ```initial()``` indicates [initial](Initials) value to be added while creating Bio Object instance.
 - ```expression()``` indicates [initial expression](Initials#initial-expressions) to evaluate and put into the Bio Object.
-- ```trimKeys()``` indicates keys to be trimmed while calling ```trim(String key)``` method.
-- ```inverseTrimKeys()``` indicates keys to not be trimmed while calling ```inverseTrim(String key)``` method.
+- ```trimKeys()``` indicates keys to be [trimmed](Trimming#trimstring-key) while calling ```trim(String key)``` method.
+- ```inverseTrimKeys()``` indicates keys [not to be trimmed](Trimming#inversetrimstring-key) while calling ```inverseTrim(String key)``` method.
 
 Here is an example with usage of above properties.
 ```java
