@@ -92,6 +92,8 @@ Bio dictionary can be exported to XML using ```toXml()``` method.
 		<value code="1" name="inline"/>
 		<value code="2" name="rotary"/>
 	</enum>
+	<super-tag name="processed_time" code="-28259" type="Time"/>
+	<super-tag name="queue_time" code="-23124" type="Time"/>
 	<func name="calculateHp" version="0" class="com.linkedlogics.bio.test.car.CalculateHorsePower" is-cached="true"/>
 </dictionary>
 ```
