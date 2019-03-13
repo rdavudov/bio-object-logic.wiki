@@ -16,6 +16,10 @@ public interface BioFunction {
 - **value** comes from left side of **.** as in ```car.engine.calculateHp()```. Here **value** will be **engine**.
 - **parameters** come from inside parenthesis as in ```car.calculatePrice(goverment.tax)```. Here **parameters** will be **government.tax**.  
 
+## @BioFunc
+This annotation is used to mark class as function and provide function name.
+- ```name()``` 
+
 Here is an example:
 ```java
 @BioFunc(name="calculateHp", isCached=true)
