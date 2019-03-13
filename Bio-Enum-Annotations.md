@@ -1,10 +1,3 @@
-## Bio Enums
-You can also define enums inside dictionary. These enums can be used as tags and will be serialized as integers. Also enum values can be exported/parsed from XML/JSON.
-
-Bio Enums are classes and must extends ```com.linkedlogics.bio.BioEnum```. Since Bio Enums are treated as numbers in [Bio Expressions](Bio-Expressions), this inheritance is required. 
-
-**Note that** ```class BioEnum ``` **extends** ```Number```. 
-
 ## @BioEnumObj
 This annotation is used to define which class holds enum definitions. As following:
 ```java
