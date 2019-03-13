@@ -24,7 +24,7 @@
 - [String Interpolation](Bio-Expression-String-Interpolation)
 - [Functions](Bio-Expression-Functions)
 ## Bio Time
-- getTime()
-- getDiff()
+- Time Expressions
+- Time Difference
 ## FAQ
 ## License
