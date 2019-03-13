@@ -11,7 +11,7 @@
 - [JSON Processing](JSON-Processing)
 - [Trimming](Trimming)
 - [Formatting](Formatting)
-- Clonning, Equality and Immutability
+- [Clonning, Equality and Immutability](Clonning)
 ## Bio Enums
 - Basics
 - Annotations
