@@ -14,8 +14,8 @@
 - [Clonning, Equality and Immutability](Clonning)
 ## Bio Enums
 - [Annotations](Bio-Enum-Annotations)
-- Composition
-- Inheritance
+- [Composition](Bio-Enum-Composition)
+- [Inheritance](Bio-Enum-Inheritance)
 - Serialization
 - XML Processing
 - JSON Processing
