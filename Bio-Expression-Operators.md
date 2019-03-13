@@ -1,6 +1,3 @@
-## Syntax
-This section describes syntax of Bio Expressions. 
-
 ## Logical Operators (and or < > <= >= = !=)
 For logical operations you can use **and** or **or** tokens. As in following examples:
 
