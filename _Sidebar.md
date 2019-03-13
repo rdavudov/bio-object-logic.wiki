@@ -13,7 +13,8 @@
 - [Formatting](Formatting)
 - [Clonning, Equality and Immutability](Clonning)
 ## Bio Enums
-- Annotations
+- [Annotations](Bio-Enum-Annotations)
+- Composition
 - Inheritance
 - Serialization
 - XML Processing
