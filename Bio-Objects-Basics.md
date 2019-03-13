@@ -8,10 +8,6 @@ public class Car extends BioObject {
   public static final String YEAR_OF_PRODUCTION = "year_of_production" ;
   @BioTag(type="String")
   public static final String PRODUCER = "producer" ;
-  @BioTag(type="Integer")
-  public static final String ENGINE = "engine" ;
-  @BioTag(type="Integer")
-  public static final String CYLINDERS = "cylinders" ;
   @BioTag(type="Double")
   public static final String FUEL_EFFICIENCY = "fuel_efficiency" ;
 }
