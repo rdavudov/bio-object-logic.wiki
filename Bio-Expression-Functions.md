@@ -18,7 +18,9 @@ public interface BioFunction {
 
 ## @BioFunc
 This annotation is used to mark class as function and provide function name.
-- ```name()``` 
+- ```name()``` indicates name of function to be used inside expressions.
+- ```cached()``` caching flag to cache function instance or each time create new instance of function class.
+- ```dictionary()``` functions also are like Bio Objects, each may belong to dictionary.
 
 Here is an example:
 ```java
