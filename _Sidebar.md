@@ -9,10 +9,9 @@
 - [Serialization](Serialization)
 - [XML Processing](XML-Processing)
 - [JSON Processing](JSON-Processing)
-- Trimming
-- Formatting
+- [Trimming](Trimming)
+- [Formatting](Formatting)
 - Clonning, Equality and Immutability
-- Bio Object Methods
 ## Bio Enums
 - Basics
 - Annotations
