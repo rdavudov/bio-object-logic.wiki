@@ -31,8 +31,8 @@ Tags are fields inside Bio Objects which are serialized or parsed from XML or JS
 - ```isExportable()``` by default all tags are exportable to XLM/JSON. If want a tag (for example password) not to be exported then this property must be ```false```.
 - ```isMandatory()``` by default is false and indicates that this tag must exist otherwise system will throw exception during validation.
 - ```isInheritable()``` by default is true and indicates that this tag can be accessed and [inherited](Inheritance) in sub classes.
-- ```initial()``` indicates initial value to be added while creating Bio Object instance.
-- ```expression()``` indicates [Bio Expression](Bio-Expressions) to evaluate and put into the Bio Object.
+- ```initial()``` indicates [initial](Initials) value to be added while creating Bio Object instance.
+- ```expression()``` indicates [initial expression](Initials#initial-expressions) to evaluate and put into the Bio Object.
 - ```trimKeys()``` indicates keys to be trimmed while calling ```trim(String key)``` method.
 - ```inverseTrimKeys()``` indicates keys to not be trimmed while calling ```inverseTrim(String key)``` method.
 
