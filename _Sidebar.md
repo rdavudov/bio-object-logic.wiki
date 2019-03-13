@@ -17,8 +17,9 @@
 - [Annotations](Bio-Enum-Annotations)
 - [Composition](Bio-Enum-Composition)
 - [Inheritance](Bio-Enum-Inheritance)
-## Bio Expressions
-- Basics and Syntax
+## [Bio Expressions](Bio-Expressions)
+- [Basics](Bio-Expression-Basics)
+- Syntax
 - Logical Operations
 - Arithmetic Operations
 - Arrays and Lists
