@@ -16,9 +16,6 @@
 - [Annotations](Bio-Enum-Annotations)
 - [Composition](Bio-Enum-Composition)
 - [Inheritance](Bio-Enum-Inheritance)
-- Serialization
-- XML Processing
-- JSON Processing
 ## Bio Expressions
 - Basics and Syntax
 - Logical Operations
