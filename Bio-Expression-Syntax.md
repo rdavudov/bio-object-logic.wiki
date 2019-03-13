@@ -32,3 +32,5 @@ You can negate boolean results by ```!``` symbol. As in following example:
 ```!(car.is_sport_car or car.max_speed > 200)```
 
 ```!car.is_sport_car```
+
+## Exists Operator (?)
