@@ -34,3 +34,8 @@ You can negate boolean results by ```!``` symbol. As in following example:
 ```!car.is_sport_car```
 
 ## Exists Operator (?)
+Exists operator is used to check whether Bio Object has a tag value or not. As in following example:
+
+```?car.engine and !?car.engine.cylinders```
+
+```car.engine.is_started and !?driver```
