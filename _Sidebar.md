@@ -7,8 +7,7 @@
 - [Inheritance](Inheritance)
 - [Serialization](Serialization)
 - [XML Processing](XML-Processing)
-- Dynamic and Conditional
-- JSON Processing
+- [JSON Processing](JSON-Processing)
 - Bio Object Methods
 - Bio Dictionary
 ## Bio Enums
