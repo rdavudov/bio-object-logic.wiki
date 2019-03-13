@@ -73,7 +73,7 @@ Bio dictionary can be exported to XML using ```toXml()``` method.
 	<obj type="Car" name="car" code="1" version="0" class="com.linkedlogics.bio.test.car.Car">
 		<tag name="multi_media_system" code="100" type="String"/>
 		<tag name="speakers" code="101" type="Integer" initial="6"/>
-		<tag name="key_password" code="838" type="String" is-xml-exportable="false"/>
+		<tag name="key_password" code="838" type="String" is-exportable="false"/>
 		<tag name="year_of_production" code="1031" type="Integer" initial="2007"/>
 		<tag name="producer" code="1620" type="String"/>
 		<tag name="model" code="1937" type="String"/>
