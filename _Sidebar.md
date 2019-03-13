@@ -10,7 +10,6 @@
 - [XML Processing](XML-Processing)
 - [JSON Processing](JSON-Processing)
 - Bio Object Methods
-- Bio Dictionary
 ## Bio Enums
 - Basics
 - Annotations
