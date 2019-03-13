@@ -70,7 +70,7 @@ Another way of parsing from XML is to use a static method ```fromXml(String xml)
 Car c = (Car) BioObject.fromXml(xml) ;
 ```
 ## type="Dynamic"
-Sometimes Bio Objects can contain dynamic expression values which can be filled afterwards using other Bio Objects.
+Sometimes Bio Objects can contain dynamic [expression](Bio-Expressions) values which can be filled afterwards using other Bio Objects.
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <car type="Car" code="1">
@@ -103,7 +103,7 @@ Now we will get
 </car>
 ```
 ## type="Conditional"
-Conditional values are evaluated based on condition. If it is satisfied then ```<value/>``` is used else ```<else-value/>``` is used. ```<else-value/>``` is optional if not provided and condition fails Bio Object will not contain any value.
+Conditional values are evaluated based on [condition](Bio-Expressions). If it is satisfied then ```<value/>``` is used else ```<else-value/>``` is used. ```<else-value/>``` is optional if not provided and condition fails Bio Object will not contain any value.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
