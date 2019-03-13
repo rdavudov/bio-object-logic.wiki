@@ -69,3 +69,53 @@ Another way of parsing from XML is to use a static method ```fromXml(String xml)
 ```java
 Car c = (Car) BioObject.fromXml(xml) ;
 ```
+## Dynamic and Conditional
+Sometimes Bio Objects can contain dynamic expression values which can be filled afterwards using other Bio Objects.
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<car type="Car" code="1">
+    <fuel-efficiency type="Double">17.8</fuel-efficiency>
+    <producer type="String">Ford</producer>
+    <year-of-production type="Integer">2019</year-of-production>
+    <horse-power type="Dynamic">calculateHP(vehicle.engine, vehicle.cylinders)</horse-power>
+    <is-driveable type="Dynamic">weather.celcius > -10 and !weather.is_windy</is-driveable>
+</car>
+```
+Last two tags are parsed as Dynamic which means that currently they contain definition of data but not actual one. In order to fill them with actual values you have to call ```fill()``` of Bio Object and provide input Bio Objects.
+```java
+Weather w = new Weather() ;
+w.setCelcius(11) ;
+w.setWindy(false) ;
+
+Car c = (Car) BioObject.fromXml(xml) ;
+c.fill(c, w) ;
+System.out.println(v) ;
+```
+Now we will get
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<car type="Car" code="1">
+    <fuel-efficiency type="Double">17.8</fuel-efficiency>
+    <producer type="String">Ford</producer>
+    <year-of-production type="Integer">2019</year-of-production>
+    <horse-power type="Double">220.0</horse-power>
+    <is-driveable type="Boolean">true</is-driveable>
+</car>
+```
+There is another example:
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<car type="Car" code="1">
+    <fuel-efficiency type="Double">17.8</fuel-efficiency>
+    <producer type="String">Ford</producer>
+    <year-of-production type="Integer">2019</year-of-production>
+    <horse-power type="Dynamic">calculateHP(vehicle.engine, vehicle.cylinders)</horse-power>
+    <is-driveable type="Dynamic">weather.celcius > -10 and !weather.is_windy</is-driveable>
+    <base-price type="Integer">20000</base-price>
+    <price type="Conditional">
+        <condition>seller.is_distributer</condition>
+        <value type="Dynamic">car.price * 1.25</value>
+        <else-value type="Dynamic">car.price</else-value>
+    <price>
+</car>
+```
