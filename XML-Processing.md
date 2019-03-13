@@ -69,7 +69,7 @@ Another way of parsing from XML is to use a static method ```fromXml(String xml)
 ```java
 Car c = (Car) BioObject.fromXml(xml) ;
 ```
-## Dynamic and Conditional
+## type="Dynamic"
 Sometimes Bio Objects can contain dynamic expression values which can be filled afterwards using other Bio Objects.
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -102,7 +102,9 @@ Now we will get
     <is-driveable type="Boolean">true</is-driveable>
 </car>
 ```
-There is another example:
+## type="Conditional"
+Conditional values are evaluated based on condition. If it is satisfied then ```<value/>``` is used else ```<else-value/>``` is used. ```<else-value/>``` is optional if not provided and condition fails Bio Object will not contain any value.
+
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <car type="Car" code="1">
@@ -111,11 +113,51 @@ There is another example:
     <year-of-production type="Integer">2019</year-of-production>
     <horse-power type="Dynamic">calculateHP(vehicle.engine, vehicle.cylinders)</horse-power>
     <is-driveable type="Dynamic">weather.celcius > -10 and !weather.is_windy</is-driveable>
-    <base-price type="Integer">20000</base-price>
+    <base-price type="Double">20000</base-price>
     <price type="Conditional">
         <condition>seller.is_distributer</condition>
-        <value type="Dynamic">car.price * 1.25</value>
-        <else-value type="Dynamic">car.price</else-value>
+        <value type="Dynamic">car.base_price * 1.25</value>
+        <else-value type="Dynamic">car.base_price</else-value>
     <price>
+</car>
+```
+```java
+Car c = (Car) BioObject.fromXml(xml) ;
+c.fill(c) ;
+System.out.println(c.toXml()) ;
+```
+will return
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<car type="Car" code="28201">
+    <base-price type="Double">20000.0</base-price>
+    <fuel-efficiency type="Double">17.8</fuel-efficiency>
+    <horse-power type="Double">220.0</horse-power>
+    <is-driveable type="Boolean">false</is-driveable>
+    <price type="Double">20000.0</price>
+    <producer type="String">Ford</producer>
+    <year-of-production type="Integer">2019</year-of-production>
+</car>
+```
+**price** is same as **base_price** because we have not provided ```seller``` object. Let's try again.
+```java
+Seller s = new Seller() ;
+s.set(Seller.IS_DISTRIBUTER, true) ;
+
+Car c = (Car) BioObject.fromXml(xml) ;
+c.fill(c, s) ;
+System.out.println(c.toXml()) ;
+```
+Now we will get
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<car type="Car" code="28201">
+    <base-price type="Double">20000.0</base-price>
+    <fuel-efficiency type="Double">17.8</fuel-efficiency>
+    <horse-power type="Double">220.0</horse-power>
+    <is-driveable type="Boolean">false</is-driveable>
+    <price type="Double">25000.0</price>
+    <producer type="String">Ford</producer>
+    <year-of-production type="Integer">2019</year-of-production>
 </car>
 ```
