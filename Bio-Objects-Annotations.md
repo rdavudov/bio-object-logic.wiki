@@ -28,7 +28,7 @@ Tags are fields inside Bio Objects which are serialized or parsed from XML or JS
 - ```isArray()``` indicates this field contains array of ```type()```.
 - ```isList()``` indicates this field contains list of ```type()```.
 - ```isEncodable()``` by default all tags are encodable or serializable. If want a tag not to be serialized then this property must be ```false```.
-- ```isExportable()``` by default all tags are exportable to XLM/JSON. If want a tag (for example password) not to be exported then this property must be ```false```.
+- ```isExportable()``` by default all tags are exportable to [XML](XML-Processing)/[JSON](JSON-Processing). If want a tag (for example password) not to be exported then this property must be ```false```.
 - ```isMandatory()``` by default is false and indicates that this tag must exist otherwise system will throw exception during validation.
 - ```isInheritable()``` by default is true and indicates that this tag can be accessed and [inherited](Inheritance) in sub classes.
 - ```initial()``` indicates [initial](Initials) value to be added while creating Bio Object instance.
