@@ -11,6 +11,7 @@
 - [JSON Processing](JSON-Processing)
 - Trimming
 - Formatting
+- Clonning, Equality and Immutability
 - Bio Object Methods
 ## Bio Enums
 - Basics
