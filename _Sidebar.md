@@ -15,7 +15,8 @@
 ## Bio Enums
 - Basics
 - Annotations
-- Serialization and Deserialization
+- Inheritance
+- Serialization
 - XML Processing
 - JSON Processing
 ## Bio Expressions
