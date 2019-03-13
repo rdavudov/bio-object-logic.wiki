@@ -9,6 +9,8 @@
 - [Serialization](Serialization)
 - [XML Processing](XML-Processing)
 - [JSON Processing](JSON-Processing)
+- Trimming
+- Formatting
 - Bio Object Methods
 ## Bio Enums
 - Basics
