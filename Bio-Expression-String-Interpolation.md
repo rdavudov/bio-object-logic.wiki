@@ -1,5 +1,5 @@
 ## String Interpolation
-String interpolation is also support by ```${  }$``` tokens. Also parsing is a little bit different. 
+String interpolation is also supported by ```${  }$``` tokens. Also parsing is a little bit different. 
 ```
 BioExpression expr = BioExpression.parseFormatted("My name is ${student.name}$. I am ${student.age}$ years old.") ;
 ```
