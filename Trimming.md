@@ -71,7 +71,6 @@ We result in following XML:
         <number-of-cylinders type="Integer">6</number-of-cylinders>
     </engine>
     <fuel-efficiency type="Double">17.8</fuel-efficiency>
-    <is-new-car type="Boolean">false</is-new-car>
     <producer type="String">Ford</producer>
     <year-of-production type="Integer">2019</year-of-production>
 </car>
