@@ -4,4 +4,5 @@ Bio Time is additional utility class for time manipulation. It provides basic ti
 For example:
 - ```1d```            means add 1 day
 - ```-1d```           means remove 1 day
-- ```3M```
+- ```3M```            means add 3 calendar months
+- ```3d+5h```         means add 3 days and 5 hours
