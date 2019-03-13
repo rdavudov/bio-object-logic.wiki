@@ -51,3 +51,5 @@ then we get new dictionary as following:
 </dictionary>
 ```
 **Note that** class for hasn't changed to newer one. This is for resolving ambiguities. Let assume we have an array of enums and first item is instance of ```com.linkedlogics.bio.test.car.EngineType``` and second item ```com.linkedlogics.bio.test.car.ext.EngineType```. If our enum array type will be ```com.linkedlogics.bio.test.car.ext.EngineType[]``` then first enum value will not fit due to improper class and will throw ```java.lang.ArrayStoreException``` exception. But if we keep super class both values will fit in. 
+
+**Note that** changing class name to for example ```PlaneEngineType``` is **NOT** recommended because all tag types will still use ```EngineType```.
