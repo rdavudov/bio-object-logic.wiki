@@ -1,0 +1,25 @@
+## Syntax
+This section describes syntax of Bio Expressions. 
+
+## Logical Operators (and or < > <= >=)
+For logical operations you can use **and** or **or** tokens. As in following examples:
+
+```car.year_of_production > 2015 or car.fuel_efficiency < 12.4```
+
+```car.is_sport_car and (car.producer = "BMW" or car.max_speed >= 200)```
+
+## Arithmetic Operators (+ - * / % ^)
+For arithmetic operations you can use standard symbols. As in following examples:
+
+```car.base_price * 1.12```
+
+```car.base_price * distributer.interest - government.vat```
+
+```1 + 2 * ( 45 / 5) / 3 - 28```
+
+```2 ^ 32 - 2 ^ 30```
+
+## Between Operator (x < y < z)
+You can also use between syntax for checking in range. As in following example:
+
+```4 < car.engine.cylinders <= 6 and car.fuel_efficiency < 15.4```
