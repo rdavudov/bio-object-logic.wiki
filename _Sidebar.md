@@ -19,10 +19,8 @@
 - [Inheritance](Bio-Enum-Inheritance)
 ## [Bio Expressions](Bio-Expressions)
 - [Basics](Bio-Expression-Basics)
-- Syntax
-- Logical Operations
-- Arithmetic Operations
-- Arrays and Lists
+- [Operations](Bio-Expression-Operations)
+- [Arrays Operations](Bio-Expression-Array-Operations)
 - Custom Functions
 ## Bio Time
 - getTime()
