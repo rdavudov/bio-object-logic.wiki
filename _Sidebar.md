@@ -12,7 +12,8 @@
 - [Trimming](Trimming)
 - [Formatting](Formatting)
 - [Clonning, Equality and Immutability](Clonning)
-## Bio Enums
+## [Bio Enums](Bio-Enum-Basics)
+- [Basics](Bio-Enum-Basics)
 - [Annotations](Bio-Enum-Annotations)
 - [Composition](Bio-Enum-Composition)
 - [Inheritance](Bio-Enum-Inheritance)
