@@ -57,7 +57,7 @@ public class Car extends BioObject {
 }
 ```
 ## @BioSuperObj and @BioSuperTag
-As discussed above each tag must belong to a Bio Object. Inside dictionary all tags a grouped under Bio Objs excluding super tags. Super tags are tags which doesn't belong to any Bio Object yet can be serialized inside it. Super tags are very useful in encoding system related information which we don't want to add to each Bio Object class such as "queue_time" or "processed_time" etc. 
+As discussed above each tag must belong to a Bio Object. Inside dictionary all tags a grouped under Bio Objs excluding super tags. Super tags are tags which doesn't belong to any Bio Object yet can be serialized inside it. Super tags are very useful in encoding system related information which we don't want to add to each Bio Object class such as **queue_time** or **processed_time** etc. 
 
 In order to use it we need to define super tags inside any kind of class by ```@BioSuperObj``` annotations. For example:
 ```java
@@ -88,7 +88,7 @@ public class MySuperTags {
 ...
 }
 ```
-For better understanding it is practical to assign minus codes to super tags and add "_" before their tag name. Minus tag codes will make easy not to mix with actual Bio Object tags and tag names starting with "_" are considered as system hence they are not exported to XML or JSON.
+For better understanding it is practical to assign **minus codes** to super tags and add **"\_"** before their tag name. Minus tag codes will make easy not to mix with actual Bio Object tags and tag names starting with "_" are considered as system hence they are not exported to XML or JSON.
 ```java
 @BioSuperObj
 public class MySuperTags {
