@@ -45,3 +45,17 @@ Exists operator is used to check whether Bio Object has a tag value or not. As i
 ```?car.engine and !?car.engine.cylinders```
 
 ```car.engine.is_started and !?driver```
+
+## Tag Operator (.)
+Tag operator is used to indicate tag of a Bio Object or a function call be instead of tag name. As in following examples:
+
+```car.engine.cylinders > 4```
+
+```car.engine.calculateHp()```
+
+## Index Operator ([ ])
+Index operators can be used to indicate index of array or list. As in following example:
+
+```car.seats[2].position```
+
+```plane.engines[3].is_started```
