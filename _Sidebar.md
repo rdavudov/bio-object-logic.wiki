@@ -2,6 +2,7 @@
 - [Basics](Bio-Objects-Basics)
 - [Annotations](Bio-Objects-Annotations)
 - [Setters and Getters](Setters-and-Getters)
+- [Initials](Initials)
 - [Composition](Composition)
 - [Dictionary](Bio-Dictionary)
 - [Inheritance](Inheritance)
