@@ -2,7 +2,7 @@
 This functionality provides how many intervals resides between two dates.
 
 ```java
-int intervals = BioTime.get(start, end, "1d") ;
+int intervals = BioTime.getDiff(start, end, "1d") ;
 ```
 Here **start** and **end** are long values of date and function will return how many days resides between these dates.
 
