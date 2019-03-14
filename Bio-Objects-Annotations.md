@@ -1,18 +1,18 @@
-Bio Objects Dictionary is being built commonly through annotations. Lets check all annotations one by one.
+Bio Objects Dictionary is being built commonly throughout annotations. Let's check all annotations one by one.
 ## @BioObj
-```@BioObj``` is used to indicate that current class is a Bio Object and dictionary should store definitions about it. Any class which ```extends BioObject``` can be annotated with this annotation.
+```@BioObj``` is used to indicate that the current class is a Bio Object and dictionary should store definitions about it. Any class which ```extends BioObject``` can be annotated with this annotation.
 ```java
 @BioObj
 public class Car extends BioObject {
 ...
 }
 ```
-Also it contains several optional properties. 
+Also, it contains several optional properties. 
 - ```code()``` codes are auto-generated if not provided. **code** is used in serialization to indicate which Bio Object's data is serialized. 
 - ```name()``` names are auto-generated as snake case based on class name. **name** is used as a reference to Bio Object inside [Bio Expressions](Bio-Expressions).
 - ```type()``` types are auto-generated as class name. **type** is used to define [composition](Composition) between Bio Objects. 
-- ```dictionary()``` is used to define dictionary id. Bio Objects can have multiple dictionaries with their own objects. **code** must be unique within one dictionary. But if more projects are using Bio Objects it will be hard to maintain uniqueness of these codes. By having separate dictionary this problem can be managed.
-- ```isLarge()``` by default all arrays/lists/objects lengths are encoded as **short** which may create problem when you try to serialize an byte array with length more than Short.MAX_VALUE (32767). Once this property is set all lengths are encoded as **int** which solves this problem but increases encoded bytes.
+- ```dictionary()``` is used to define dictionary id. Bio Objects can have multiple dictionaries with their own objects. **code** must be unique within one dictionary. But if more projects are using Bio Objects it will be hard to maintain the uniqueness of these codes. By having a separate dictionary this problem can be managed.
+- ```isLarge()``` by default all arrays/lists/objects lengths are encoded as **short** which may create problem when you try to serialize a byte array with length more than Short.MAX_VALUE (32767). Once this property is set all lengths are encoded as **int** which solves this problem but increases encoded bytes.
 
 ```java
 @BioObj(code=1, dictionary=1, name="car", type="Car", isLarge=true)
@@ -24,13 +24,13 @@ public class Car extends BioObject {
 ## @BioTag
 Tags are fields inside Bio Objects which are serialized or parsed from XML or JSON. Using this annotation we define all necessary information to perform these operations.
 - ```code()``` codes are auto-generated if not provided. **code** is used in serialization to indicate which tag's data is serialized.
-- ```type()``` indicates types can be used in Bio Objects. This information is used in lots of places such as seriazliation, XML parsing, JSON parsing, formatting etc. Here are supported [types](Bio-Objects-Annotations#bio-types).
+- ```type()``` indicates types can be used in Bio Objects. This information is used in lots of places such as serialization, XML parsing, JSON parsing, formatting etc. Here are supported [types](Bio-Objects-Annotations#bio-types).
 - ```isArray()``` indicates this field contains array of ```type()```.
 - ```isList()``` indicates this field contains list of ```type()```.
-- ```isEncodable()``` by default all tags are encodable or serializable. If want a tag not to be serialized then this property must be ```false```.
-- ```isExportable()``` by default all tags are exportable to [XML](XML-Processing)/[JSON](JSON-Processing). If want a tag (for example password) not to be exported then this property must be ```false```.
-- ```isMandatory()``` by default is false and indicates that this tag must exist otherwise system will throw exception during validation.
-- ```isInheritable()``` by default is true and indicates that this tag can be accessed and [inherited](Inheritance) in sub classes.
+- ```isEncodable()``` by default all tags are encodable or serializable. If you want a tag not to be serialized then this property must be ```false```.
+- ```isExportable()``` by default all tags are exportable to [XML](XML-Processing)/[JSON](JSON-Processing). If you want a tag (for example password) not to be exported then this property must be ```false```.
+- ```isMandatory()``` by default is false and indicates that this tag must exist otherwise the system will throw an exception during validation.
+- ```isInheritable()``` by default is true and indicates that this tag can be accessed and [inherited](Inheritance) in subclasses.
 - ```initial()``` indicates [initial](Initials) value to be added while creating Bio Object instance.
 - ```expression()``` indicates [initial expression](Initials#initial-expressions) to evaluate and put into the Bio Object.
 - ```trimKeys()``` indicates keys to be [trimmed](Trimming#trimstring-key) while calling ```trim(String key)``` method.
@@ -59,7 +59,7 @@ public class Car extends BioObject {
 ## @BioSuperObj and @BioSuperTag
 As discussed above each tag must belong to a Bio Object. Inside dictionary all tags a grouped under Bio Objs excluding super tags. Super tags are tags which doesn't belong to any Bio Object yet can be serialized inside it. Super tags are very useful in encoding system related information which we don't want to add to each Bio Object class such as **queue_time** or **processed_time** etc. 
 
-In order to use it we need to define super tags inside any kind of class by ```@BioSuperObj``` annotations. For example:
+In order to use it, we need to define super tags inside any kind of class by ```@BioSuperObj``` annotations. For example:
 ```java
 @BioSuperObj
 public class MySuperTags {
@@ -114,7 +114,7 @@ public class NewCar {
 	public static final String SPEAKERS = "speakers" ;
 }
 ```
-Here we annotate that NewCar class will modify dictionary. Be careful we are not extending Car here we just add new tag definition to dictionary. In order to indicate which Bio Object is on targed we need to speficy ```obj``` property in ```@BioRemoteTag``` annotation. Here we must provide ```type()``` of Bio Object.
+Here we annotate that NewCar class will modify the dictionary. Be careful we are not extending Car here we just add new tag definition to the dictionary. In order to indicate which Bio Object is on target, we need to specify ```obj``` property in ```@BioRemoteTag``` annotation. Here we must provide ```type()``` of Bio Object.
 
 Remote tags can be applied to multiple Bio Objects as following:
 ```java
@@ -133,7 +133,7 @@ public class NewCar {
 Here multiple Bio Object definitions are impacted each will receive a tag definition. Other tag properties are also available for Remote and Super tags.
 
 ## @BioProfile
-When Bio Objects are used extensively through out the projects sometimes unnecessary objects are added to the dictionary because they are inside JAR files with necessary annotations. But in some cases not all these Bio Objects are needed to be added to dictionary. Developers can use ```@BioProfile``` annotations to mark Bio Objects for each project. Bio Object having custom profiles will be checked and added to dictionary only if bio profile exist in configuration.
+When Bio Objects are used extensively throughout the projects sometimes unnecessary objects are added to the dictionary because they are inside JAR files with necessary annotations. But in some cases, not all these Bio Objects are needed to be added to the dictionary. Developers can use ```@BioProfile``` annotations to mark Bio Objects for each project. Bio Object having custom profiles will be checked and added to the dictionary only if bio profile exists in configuration.
 ```java
 @BioObj
 public class Car extends BioObject {
@@ -151,7 +151,7 @@ public class Truck extends BioObject {
 ...
 }
 ```
-By default ```Car``` and ```Truck``` will be added to the dictionary but ```Ship``` will checked against profiles. If not profile is set then ```Ship``` will be loaded to the dictionary.
+By default ```Car``` and ```Truck``` will be added to the dictionary but ```Ship``` will be checked against profiles. If not profile is set then ```Ship``` will be loaded to the dictionary.
 
 In order to set profiles we need to modify BioDictionaryBuilder instance as following:
 ```java
