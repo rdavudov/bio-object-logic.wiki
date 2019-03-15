@@ -1,5 +1,4 @@
 ## Quick Start
-
 Bio Objects can be defined using @annotations or inside XML configuration. Here is an example:
 ```java
 @BioObj
