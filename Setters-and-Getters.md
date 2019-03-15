@@ -1,20 +1,21 @@
 ## Setters and Getters
 Bio Object provides default set and casted get methods already. For example:
 ```java
-v.set(Vehicle.PRODUCER, "Ford") ;
-v.set(Vehicle.YEAR_OF_PRODUCTION, 2019) ;
-v.set(Vehicle.FUEL_EFFICIENCY, 17.8) ;
-v.set("undefined tag", "Hello world") ;
+Car c = new Car() ;
+C.set(Car.PRODUCER, "Ford") ;
+C.set(Car.YEAR_OF_PRODUCTION, 2019) ;
+C.set(Car.FUEL_EFFICIENCY, 17.8) ;
+C.set("undefined tag", "Hello world") ;
 
-v.getString(Vehicle.PRODUCER) ;
-v.getInt(Vehicle.YEAR_OF_PRODUCTION) ;
-v.getDouble(Vehicle.FUEL_EFFICIENCY) ;
-v.get("undefined tag") ;
+c.getString(Vehicle.PRODUCER) ;
+c.getInt(Vehicle.YEAR_OF_PRODUCTION) ;
+c.getDouble(Vehicle.FUEL_EFFICIENCY) ;
+c.get("undefined tag") ;
 ```
 or you can still write standard setter/getters as following:
 ```java
 @BioObj
-public class Vehicle extends BioObject {
+public class Car extends BioObject {
   @BioTag(type="Integer")
   public static final String YEAR_OF_PRODUCTION = "year_of_production" ;
   @BioTag(type="String")
@@ -46,13 +47,13 @@ public class Vehicle extends BioObject {
 ## Removals
 There are also several methods for removing tags from Bio Object. 
 ```java
-v.remove(Vehicle.PRODUCER) ;
-v.remove(Vehicle.YEAR_OF_PRODUCTION) ;
-v.remove("undefined tag", "Hello world") ;
+c.remove(Car.PRODUCER) ;
+c.remove(Car.YEAR_OF_PRODUCTION) ;
+c.remove("undefined tag", "Hello world") ;
 ```
 Or to remove all tags you can call ```clear()``` or ```empty()```
 ```java
-v.clear() ;
-v.empty().set(Vehicle.PRODUCER, "Ford") ;
+c.clear() ;
+c.empty().set(Car.PRODUCER, "Ford") ;
 ```
 The only difference is ```empty()``` returns current Bio Object instance or this.
