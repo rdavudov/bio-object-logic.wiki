@@ -5,12 +5,12 @@ Car c = new Car() ;
 c.set(Car.PRODUCER, "Ford") ;
 c.set(Car.YEAR_OF_PRODUCTION, 2019) ;
 c.set(Car.FUEL_EFFICIENCY, 17.8) ;
-c.set("undefined tag", "Hello world") ;
+c.set("undefined_tag", "Hello world") ;
 
 c.getString(Car.PRODUCER) ;
 c.getInt(Car.YEAR_OF_PRODUCTION) ;
 c.getDouble(Car.FUEL_EFFICIENCY) ;
-c.get("undefined tag") ;
+c.get("undefined_tag") ;
 ```
 or you can still write standard setter/getters as following:
 ```java
@@ -49,7 +49,7 @@ There are also several methods for removing tags from Bio Object.
 ```java
 c.remove(Car.PRODUCER) ;
 c.remove(Car.YEAR_OF_PRODUCTION) ;
-c.remove("undefined tag", "Hello world") ;
+c.remove("undefined_tag", "Hello world") ;
 ```
 Or to remove all tags you can call ```clear()``` or ```empty()```
 ```java
