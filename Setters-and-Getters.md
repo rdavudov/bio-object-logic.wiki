@@ -7,9 +7,9 @@ C.set(Car.YEAR_OF_PRODUCTION, 2019) ;
 C.set(Car.FUEL_EFFICIENCY, 17.8) ;
 C.set("undefined tag", "Hello world") ;
 
-c.getString(Vehicle.PRODUCER) ;
-c.getInt(Vehicle.YEAR_OF_PRODUCTION) ;
-c.getDouble(Vehicle.FUEL_EFFICIENCY) ;
+c.getString(Car.PRODUCER) ;
+c.getInt(Car.YEAR_OF_PRODUCTION) ;
+c.getDouble(Car.FUEL_EFFICIENCY) ;
 c.get("undefined tag") ;
 ```
 or you can still write standard setter/getters as following:
