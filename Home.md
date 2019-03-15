@@ -13,4 +13,4 @@ Bio Objects is a library that can be used as a replacement for **Java Beans**. B
 
 **You may have concerns about Maps and their memory consumption etc.** But in terms of flexibility Maps provide a better experience. 
 
-Bio Objects are an easy solution where Model objects are changed frequently and developers don't want to change the main code each time. Also, it contains some additional functionalities which are very helpful. 
+Bio Objects are an easy solution where Model objects are changed frequently and developers don't want to change the main code each time. Also, it contains some additional functionalities which are very helpful.
