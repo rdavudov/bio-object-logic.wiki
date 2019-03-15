@@ -2,10 +2,10 @@
 Bio Object provides default set and casted get methods already. For example:
 ```java
 Car c = new Car() ;
-C.set(Car.PRODUCER, "Ford") ;
-C.set(Car.YEAR_OF_PRODUCTION, 2019) ;
-C.set(Car.FUEL_EFFICIENCY, 17.8) ;
-C.set("undefined tag", "Hello world") ;
+c.set(Car.PRODUCER, "Ford") ;
+c.set(Car.YEAR_OF_PRODUCTION, 2019) ;
+c.set(Car.FUEL_EFFICIENCY, 17.8) ;
+c.set("undefined tag", "Hello world") ;
 
 c.getString(Car.PRODUCER) ;
 c.getInt(Car.YEAR_OF_PRODUCTION) ;
