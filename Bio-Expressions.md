@@ -1,5 +1,5 @@
 ## Bio Expressions
-Bio Expression is an expression language which is evaluated using Bio Object in variables. It supports both logical and arithmetic operations. Bio Objects are very useful in conjunction with Bio Expressions where you can write dynamic decision making mechanisms for your application. 
+Bio Expression is an expression language which is evaluated using Bio Object as input variables. It supports both logical and arithmetic operations and functions. Bio Objects are very useful in conjunction with Bio Expressions where you can write dynamic decision making mechanisms for your application. 
 
 Any Bio Object can be used and all its tags are accessible inside expressions. Here are examples:
 
