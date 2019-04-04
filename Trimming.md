@@ -1,8 +1,8 @@
 ## Trimming
-Trimming means to remove tags from Bio Object instance. There several methods of trimming.
+Trimming means to remove tags from Bio Object instance. There are several methods of trimming.
 
 ## trim()
-This methods removes all keys which are not found in the dictionary. For example:
+This method removes all keys which are not found in the dictionary. For example:
 ```java
 Car c = new Car() ;
 c.set(Car.PRODUCER, "Ford") ;
