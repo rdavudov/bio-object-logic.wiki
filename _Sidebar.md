@@ -23,6 +23,7 @@
 - [Arrays Operations](Bio-Expression-Array-Operations)
 - [String Interpolation](Bio-Expression-String-Interpolation)
 - [Functions](Bio-Expression-Functions)
+- [Expression as Function]
 ## [Bio Time](Bio-Time)
 - [Time Expressions](Bio-Time-Expressions)
 - [Time Difference](Bio-Time-Difference)
