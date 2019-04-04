@@ -31,7 +31,7 @@ All these methods provides input stream to parse XML dictionary definition. Seve
 Multiple profiles can be added to dictionary builder to check. If ```@BioProfile``` value matches profiles then that BioObject will be added to dictionary. If we want only specific profiles to be added then we first add profiles and then set ```isOnlyProfiles()``` to **true**.
 
 ### setMapObjectClass()
-By default Bio Object instantiates a ```java.util.HashMap``` instance as a map. But a custome map implementation can be used set to be used. For example you can use [Trove](https://bitbucket.org/trove4j/trove/src/master/) library for less memory usage.
+By default Bio Object instantiates a ```java.util.HashMap``` instance as a map. But a custom map implementation can be used. For example you can use [Trove](https://bitbucket.org/trove4j/trove/src/master/) library for less memory usage.
 ```java
 new BioDictionaryBuilder().setMapObjectClass(THashMap.class).build();
 ```
