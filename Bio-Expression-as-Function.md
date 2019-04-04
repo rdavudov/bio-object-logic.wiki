@@ -16,3 +16,8 @@ System.out.println(e.getValue());
 ```
 42
 ```
+## A Functions XML file
+You can add your custom functions to a separate XML file and use it while building your dictionary.
+```java
+new BioDictionaryBuilder().addResource("dictionary.xml").addResource("myfunctions.xml").build();
+```
