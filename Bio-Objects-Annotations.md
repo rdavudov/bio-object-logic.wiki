@@ -1,13 +1,13 @@
-Bio Objects Dictionary is being built commonly throughout annotations. Let's check all annotations one by one.
+Bio Objects Dictionary is built throughout annotations by default. In this section we will analyze annotation details.
 ## @BioObj
-```@BioObj``` is used to indicate that the current class is a Bio Object and dictionary should store definitions about it. Any class which ```extends BioObject``` can be annotated with this annotation.
+```@BioObj``` is used to indicate that the current class is a Bio Object and dictionary should store definitions about it. Any class which ```extends BioObject``` can be annotated with this annotation otherwise dictionary will throw an exception.
 ```java
 @BioObj
 public class Car extends BioObject {
 ...
 }
 ```
-Also, it contains several optional properties. 
+It also contains additional optional attributes. 
 - ```code()``` codes are auto-generated if not provided. **code** is used in serialization to indicate which Bio Object's data is serialized. 
 - ```name()``` names are auto-generated as snake case based on class name. **name** is used as a reference to Bio Object inside [Bio Expressions](Bio-Expressions).
 - ```type()``` types are auto-generated as class name. **type** is used to define [composition](Composition) between Bio Objects. 
