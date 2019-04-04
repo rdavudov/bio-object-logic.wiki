@@ -16,6 +16,21 @@ System.out.println(e.getValue());
 ```
 42
 ```
+## Reference to caller
+Assume that we want to use value of caller in our expression. For example:
+```
+car.engine.capacity.boost(2)
+```
+Here we want to boost capacity by multiplying by 2. Question here is how we can refer to ```capacity``` inside our expression. Here is the answer:
+```xml
+<dictionary code="0">
+	<func name="boost" version="0" parameters="f">
+		self * f
+	</func>
+</dictionary>
+```
+**self** always refers to the left side or the caller value while this function is being evaluated.
+
 ## A Functions XML file
 You can add your custom functions to a separate XML file and use it while building your dictionary.
 ```java
