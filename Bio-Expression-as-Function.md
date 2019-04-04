@@ -7,7 +7,7 @@ At previous section you had to write a Java class for a custom function. There i
 	</func>
 </dictionary>
 ```
-**Note that** we didn't define a ```class``` attribute here because we have provided an expression. These functions are instantiated using ```GenericFunction``` class and store together with other functions. 
+**Note that** we didn't define a ```class``` attribute here because we have provided an expression. These functions are instantiated using ```GenericFunction``` class and are stored together with other functions. 
 Usage is same as other functions.
 ```java
 BioExpression e = BioExpression.parse("add(16,26)") ;
