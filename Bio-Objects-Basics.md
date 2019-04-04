@@ -1,5 +1,5 @@
 ## Quick Start
-Bio Objects can be defined using @annotations or inside XML configuration. Here is an example:
+Bio Objects can be defined using @annotations or using XML configuration. Here is an example:
 ```java
 @BioObj
 public class Car extends BioObject {
@@ -11,10 +11,10 @@ public class Car extends BioObject {
   public static final String FUEL_EFFICIENCY = "fuel_efficiency" ;
 }
 ```
-Here we annotate a class ```Car```  which extends ```BioObject``` by annotation ```@BioObj``` and also we annotate its fields which will be used in serialization, xml/json mapping, formatting etc. by annotation ```@BioTag```.
+Here we annotate a class ```Car```  which extends ```BioObject``` by annotation ```@BioObj``` and also we annotate its fields which will be used in serialization, xml/json mapping, formatting etc. by an annotation ```@BioTag```.
 
 
-First of all we need to create dictionary which is done by following code. Bio Dictionary finds all annotated classes and fields and give them an id(or code). This code is being used during serialization instead of serializing String names. 
+First of all we need to create dictionary which is done by following code. Bio Dictionary finds all annotated classes and fields and give them an id (or code). This code will be used during serialization. It is serializing codes instead of String names. 
 ```java
  new BioDictionaryBuilder().build(); 
  ```
@@ -31,9 +31,9 @@ First of all we need to create dictionary which is done by following code. Bio D
  ```java
  Car c = BioDictionary.getDictionary().getFactory().newBioObject(Car.class) ;
  ```
-Difference is in that second method will use latest concrete class in the classpath which extends Car and adds some more tags. If you use first method you will get an instance of exact ```Car``` class. 
+Difference is in that second method will use latest concrete class in the dictionary which extends Car and adds some more tags. If you use first method you will get an instance of exact ```Car``` class. 
 
-You can also provide initial values as Bio Object to factory method where new Bio Object will contain all those initial values as following:
+You can also provide initial values map as Bio Object to factory method where new Bio Object will contain all those initial values as following:
  ```java
 BioObject initials = new BioObject() ;
 initials.set("producer", "Toyota") ;
