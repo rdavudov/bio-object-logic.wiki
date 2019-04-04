@@ -1,5 +1,5 @@
 ## Bio Expressions as a Function
-At previous section you had to write a Java class for a custom function. There is also an alternative way to define functions as a [Bio Expressions](Bio-Expressions). You need to add function definition into dictionary xml using ```<func/>``` tag.
+At previous section you had to write a Java class for a custom function. There is also an alternative way to define functions as [Bio Expressions](Bio-Expressions). You need to add function definition into dictionary xml using ```<func/>``` tag.
 ```xml
 <dictionary code="0">
 	<func name="add" version="0" parameters="a,b">
