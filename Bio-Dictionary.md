@@ -1,5 +1,5 @@
 ## Bio Dictionary
-Bio Dictionary is a single entity to manage all Bio Object definitions from same place. There can be multiple dictionaries configured by ```dictionary``` property inside annotations. Dictionary holds information about Bio Objects as BioObj, Bio Enums as BioEnumObj and Super Tags and Functions. 
+Bio Dictionary is a singleton object to manage all Bio Object definitions from same place. There can be multiple dictionaries configured by ```dictionary``` property inside annotations. Dictionary holds information about Bio Objects as BioObj, Bio Enums as BioEnumObj and Super Tags and Functions. 
 
 Bio Dictionary is built by ```BioDictionaryBuilder``` as following:
 ```java
