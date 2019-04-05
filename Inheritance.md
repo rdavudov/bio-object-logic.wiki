@@ -1,5 +1,5 @@
 ## Inheritance
-Bio Object can be inherited to add new tags. But ```@BioObj``` must exist in sub class also. In this bio dictionary will contain different Bio Object but including tags of super class.
+Bio Object can be exxtended in order to add new tags. But ```@BioObj``` must exist in sub class also. In this bio dictionary will contain different Bio Object but including tags of super class.
 ```java
 @BioObj
 public class Car extends BioObject {
