@@ -8,7 +8,7 @@ new BioDictionaryBuilder().build();
 But ```BioDictionaryBuilder``` has other several methods.
 - ```addPackage()``` to specify package mask to traverse for Bio Object annotations
 - ```addProfile()``` to add [profiles](Bio-Objects-Annotations#bioprofile)
-- ```isOnlyProfiles()``` to add objects having profiles specified and skip all others
+- ```setOnlyProfiles()``` to add objects having profiles specified and skip all others
 - ```addFile()``` to specify a file where XML definition of dictionary is located
 - ```addResource()``` to specify a resource where XML definition of dictionary is located
 - ```addUrl()``` to specify a URL where XML definition of dictionary is located
@@ -27,8 +27,8 @@ new BioDictionaryBuilder().addPackage("com.test").addPackage("net.test").build()
 ### addFile(), addResource() and addUrl()
 All these methods provides input stream to parse XML dictionary definition. Several sources can be combined together last source changes will be applied on top of previous ones.
 
-### addProfile() and isOnlyProfiles()
-Multiple profiles can be added to dictionary builder to check. If ```@BioProfile``` value matches profiles then that BioObject will be added to dictionary. If we want only specific profiles to be added then we first add profiles and then set ```isOnlyProfiles()``` to **true**.
+### addProfile() and setOnlyProfiles()
+Multiple profiles can be added to dictionary builder to check. If ```@BioProfile``` value matches profiles then that BioObject will be added to dictionary. If we want only specific profiles to be added then we first add profiles and then set ```setOnlyProfiles()``` to **true**.
 
 ### setMapObjectClass()
 By default Bio Object instantiates a ```java.util.HashMap``` instance as a map. But a custom map implementation can be used. For example you can use [Trove](https://bitbucket.org/trove4j/trove/src/master/) library for less memory usage.
