@@ -42,4 +42,4 @@ public class Car extends BioObject {
 ```
 Initial expressions are defined using ```expression``` property inside annotation. 
 
-**Note that** initials are processed before initial expressions. For example **year_of_production** is initial and also it is used in another tag's initial expression.
+**Note that** initials are processed before initial expressions. For example **year_of_production** is initial and also it is used in **is_new_car** tag's initial expression.
