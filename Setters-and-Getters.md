@@ -45,13 +45,13 @@ public class Car extends BioObject {
 }
 ```
 ## Removals
-There are also several methods for removing tags from Bio Object. 
+You can use ```remove()``` for removing tags from a Bio Object. 
 ```java
 c.remove(Car.PRODUCER) ;
 c.remove(Car.YEAR_OF_PRODUCTION) ;
 c.remove("undefined_tag", "Hello world") ;
 ```
-Or to remove all tags you can call ```clear()``` or ```empty()```
+Or you can call ```clear()``` or ```empty()```
 ```java
 c.clear() ;
 c.empty().set(Car.PRODUCER, "Ford") ;
