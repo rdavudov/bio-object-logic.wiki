@@ -1,5 +1,5 @@
 ## Logical Operators (< > <= >= = !=)
-For logical operations you can use **and** or **or** tokens. As in following examples:
+For logical operations are supported for arrays. As in following examples:
 
 ```car.year_of_production = [2012, 2015, 2018]```
 
