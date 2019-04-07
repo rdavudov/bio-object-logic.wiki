@@ -9,7 +9,7 @@ c.set("undefined tag", "Hello World") ;
 BioObjectBinaryParser parser = new BioObjectBinaryParser() ;
 byte[] encoded = parser.encode(c) ;
 ```
-Bio Object only serializes tags and values. No other class information is not serialized. We rely on dictionary definition on the other side which will decode same bytes. 
+Bio Object only serializes tags and values. No other class information is serialized. We rely on dictionary definition on the other side which will decode same bytes. 
 ```java
 Car c2 = (Car) parser.decode(encoded) ;
 ```
@@ -31,7 +31,7 @@ byte[] encoded = parser.encode(c, true) ;
 First boolean is flag indicates **isCompressed**.
 
 ## Lossless
-There can be a case where we have lots of additional tags (undefined) but still want to encode them. In this case ```BioObjectBinarParser``` supports **lossless** encoding. Which actually exports Bio Object to XML and serializes XML to bytes with a custom flag. While decoding, parser knows that these bytes are output of XML and reverse same operation and you get exactly same Bio Object as before.
+There can be a case where we have lots of additional undefined tags but still want to encode them. In this case ```BioObjectBinarParser``` supports **lossless** encoding which actually exports Bio Object to XML and serializes XML to bytes with a custom flag. Otherwise, all undefined tags will be removed during serialization. While decoding, parser knows that these bytes are output of XML and reverse same operation and you get exactly same Bio Object as before.
 ```java
 byte[] encoded = parser.encode(c, false, true) ;
 ```
