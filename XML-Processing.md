@@ -115,7 +115,7 @@ Conditional values are evaluated based on [condition](Bio-Expressions). If it is
     <is-driveable type="Dynamic">weather.celcius > -10 and !weather.is_windy</is-driveable>
     <base-price type="Double">20000</base-price>
     <price type="Conditional">
-        <condition>seller.is_distributer</condition>
+        <condition>?seller and seller.is_distributer</condition>
         <value type="Dynamic">car.base_price * 1.25</value>
         <else-value type="Dynamic">car.base_price</else-value>
     <price>
