@@ -5,7 +5,7 @@ Logical operations are supported for arrays. As in following examples:
 
 ```car.producer != ['BMW','Mercedes']```
 
-**Note that** above checks are performed against all array elements. If ```car.year_of_production``` is equal to any of array elements result will be **true**. If ```car.producer``` is not equal to all of array elements result will be **true**.
+**Note that** above checks are performed against all array elements. If ```car.year_of_production``` is equal to **any** of array elements result will be **true**. If ```car.producer``` is not equal to **all** of array elements result will be **true**.
 
 ## Arithmetic Operators (+ - * / %)
 For arithmetic operations on arrays one of the sides must be number. **Note that** expression syntax doesn't support complex array/matrix operations.
