@@ -1,5 +1,5 @@
 ## Composition
-Bio Object can be composed by other Bio Objects. There is nothing unusual here. The only crucial part is to use ```type()``` properties from ```@BioObj``` annotation. ```type()``` is by default class name but can be altered. 
+Bio Object can be composed by other Bio Objects. You have to use ```type()``` properties from ```@BioObj``` annotation. ```type()``` is by default class name but can be altered. 
 
 In order to compose we need to speficy tag by setting ```type``` property type of inner Bio Object as following:
 ```java
