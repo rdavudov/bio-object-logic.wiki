@@ -77,7 +77,7 @@ Sometimes Bio Objects can contain dynamic [expression](Bio-Expressions) values w
     <fuel-efficiency type="Double">17.8</fuel-efficiency>
     <producer type="String">Ford</producer>
     <year-of-production type="Integer">2019</year-of-production>
-    <horse-power type="Dynamic">calculateHP(vehicle.engine, vehicle.cylinders)</horse-power>
+    <horse-power type="Dynamic">calculateHP(car.engine.capacity, car.engine.cylinders)</horse-power>
     <is-driveable type="Dynamic">weather.celcius > -10 and !weather.is_windy</is-driveable>
 </car>
 ```
@@ -111,7 +111,7 @@ Conditional values are evaluated based on [condition](Bio-Expressions). If it is
     <fuel-efficiency type="Double">17.8</fuel-efficiency>
     <producer type="String">Ford</producer>
     <year-of-production type="Integer">2019</year-of-production>
-    <horse-power type="Dynamic">calculateHP(vehicle.engine, vehicle.cylinders)</horse-power>
+    <horse-power type="Dynamic">calculateHP(car.engine.capacity, car.engine.cylinders)</horse-power>
     <is-driveable type="Dynamic">weather.celcius > -10 and !weather.is_windy</is-driveable>
     <base-price type="Double">20000</base-price>
     <price type="Conditional">
