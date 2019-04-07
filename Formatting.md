@@ -2,7 +2,7 @@
 Since Bio Objects are maps we can put any type of value inside. Sometimes these values' types do not match with the dictionary. For example, if **year_of_production** is ```Integer``` but we can put it as ```String```. Especially parsed from HTTP request all parameters will strings. It will be difficult to convert all strings into correct types as in dictionary. 
 
 ## format()
-```format()``` method solves above problem. You only need to call this method and rest will done by itself.
+```format()``` method solves above problem. You only need to call this method and rest will be handled by itself.
 ```java
 Car c = new Car() ;
 c.set(Car.PRODUCER, "Ford") ;
