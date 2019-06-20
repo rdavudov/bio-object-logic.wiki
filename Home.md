@@ -1,5 +1,5 @@
 # Bio Objects
-Bio Objects is a library that can be used as a replacement for **Java Beans**. Bio Objects are based on Maps (Keys-Values) and you will only need to extend ```BioObject``` class and add necessary annotations. Bio Dictionary will be built based on @annotations or XML configuration and will contain all the information required for serialization, XML/JSON parsing etc. Once everything is set up **Bio Objects** library gives you the following cool features discussed in the next section.
+Bio Objects is a library that can be used as a replacement for **Java Beans**. Bio Objects are based on Maps (Keys-Values) and you will only need to extend ```BioObject``` class and add necessary annotations. Bio Dictionary will be built based on @annotations or XML configuration and will contain all the information required for serialization, XML/JSON parsing etc. Once everything is set up **Bio Objects** library gives you the following cool features discussed in the next sections.
 
 ## Cool Features
 - Easily customizable by adding new keys to the map, without changing your code.
