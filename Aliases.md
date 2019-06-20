@@ -1,5 +1,5 @@
 ## Aliases
-It is possible to define an alias to another key or to an [expression](Bio-Expressions). Is it useful to define optional keys to values and those keys can be used only for value retrieval or inside expressions.
+It is possible to define an alias to another key or to an [expression](Bio-Expressions). It is useful to define optional keys to values and those keys can be used only for value retrieval or inside expressions.
 ```java
 Car c = new Car() ;
 c.set(Car.PRODUCER, "Toyota") ;
