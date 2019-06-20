@@ -6,7 +6,7 @@ BioExpression expr = BioExpression.parseFormatted("My name is ${student.name}$. 
 When we call it using a student Bio Object we get following result.
 ```java
 Student s = new Student() ;
-s.set(Student.NAME, "Daniel") ;
+s.set(Student.NAME, "Danial") ;
 s.set(Student.AGE, 18) ;
 
 String interpolated = (String) expr.getValue(s) ;
