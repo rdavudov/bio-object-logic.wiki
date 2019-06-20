@@ -10,8 +10,7 @@ c.set(Car.PRODUCER, "Toyota") ;
 c.set("undefined tag", "Hello World") ;
 ``` 
 ```java
-JSONObject json = c.toJson() ;
-System.out.println(json.toString(4)) ;
+System.out.println(c.toJson()) ;
 ```
 We will get
 ```json
