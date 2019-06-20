@@ -183,8 +183,6 @@ This section is not ready yet. Here it will be discussed how to handle different
 - ```Time``` (is stored as Long but during XML/JSON processing exported as date String)
 - ```BioObject``` (is composition of other Bio Objects)
 - ```BioEnum```
-- ```Properties``` (is composition of a Bio Object with no code/name/type just Keys and Values)
-
 
 
 
