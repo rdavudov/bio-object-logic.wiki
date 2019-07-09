@@ -27,8 +27,13 @@ then ```YEAR_OF_PRODUCTION``` will be replaced only if new value is greater than
 ## Merge Types
 * ```DoNotReplace``` Does not replace this tag
 * ```Replace``` Replaces this tag with provided one
-* ```Replace``` Replaces this tag with provided one
-* ```Replace``` Replaces this tag with provided one
-* ```Replace``` Replaces this tag with provided one
-* ```Replace``` Replaces this tag with provided one
-* ```Replace``` Replaces this tag with provided one
+* ```ReplaceWithMax``` Replaces this tag if new value is greater than old value
+* ```ReplaceWithMin``` Replaces this tag if new value is smaller than old value
+* ```ReplaceWithNew``` Replaces this tag if new value is newer than old value
+* ```ReplaceWithOld``` Replaces this tag if new value is older than old value
+* ```ReplaceByAnd``` Replaces this tag by anding new and old values
+* ```ReplaceByOr``` Replaces this tag by oring new and old values
+* ```ReplaceByAdd``` Replaces this tag by adding new and old values. In case of Arrays and Lists and Strings it will be append. 
+* ```ReplaceBySubtract``` Replaces this tag by substracting new value from old value
+* ```ReplaceByMultiply``` Replaces this tag by multiplying new and old values
+* ```ReplaceByDivide``` Replaces this tag by dividing old to new value
