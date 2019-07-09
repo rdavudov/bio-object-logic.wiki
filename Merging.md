@@ -25,6 +25,7 @@ If we define tag as following:
 then ```YEAR_OF_PRODUCTION``` will be replaced only if new value is greater than old one.
 
 ## Merge Types
+Bio Object supports several options for merging tags. Default type is ```Replace```. Please see below:
 * ```DoNotReplace``` Does not replace this tag
 * ```Replace``` Replaces this tag with provided one
 * ```ReplaceWithMax``` Replaces this tag if new value is greater than old value
