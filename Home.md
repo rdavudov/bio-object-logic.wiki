@@ -11,6 +11,6 @@ Bio Objects is a library that can be used as a replacement for **Java Beans**. B
 - Immutability support
 - **Fast Expression Language evaluation (10x faster than SpEL)**
 
-**You may have concerns about Maps and their memory consumption etc.** But in terms of flexibility Maps provide a better experience. Moreover, you can use alternative ```Map``` implementations instead of ```java.util.HashMap``` such as trove4j[https://bitbucket.org/trove4j]
+**You may have concerns about Maps and their memory consumption etc.** But in terms of flexibility Maps provide a better experience. Moreover, you can use alternative ```Map``` implementations instead of ```java.util.HashMap``` such as [trove4j](https://bitbucket.org/trove4j)
 
 Bio Objects are an easy solution where Model objects are changed frequently and developers don't want to change the main code each time. Also, it contains some additional functionalities which are very helpful.
